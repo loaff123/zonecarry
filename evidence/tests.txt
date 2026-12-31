@@ -1,0 +1,43 @@
+{
+  threeSigma: {
+    estimate: 370.3983473449198,
+    tailBound: 1.3532527599631546e-14,
+    states: 1
+  },
+  combined: {
+    estimate: 91.75281803279964,
+    tailBound: 3.828487988504781e-67,
+    states: 316
+  }
+}
+✔ Published NIST flow observations, limits and example policies (57.482785ms)
+✔ NIST run length references for a fresh continuous chart (120.759218ms)
+✔ Equality at a cap changes the best policy. Count all binary words. (9.745242ms)
+✔ Disabled startup rules do not win a zero cap (0.917082ms)
+✔ First simultaneous signal retained and ranking suppressed (0.51152ms)
+✔ Full windows can force the next hit regardless of its value (0.189101ms)
+✔ Centre breaks a run. Seven nonzero points, then rounded centre mass (0.270381ms)
+✔ Independent tails and exact limits (0.290612ms)
+✔ All quantization steps, odds and mirror symmetry (3.972574ms)
+✔ One hundred observations, monotonic risk and probability conservation (34.052194ms)
+✔ Rectangular CSV even with blocked forecasts (2.228912ms)
+✔ CLI rejects oversized stdin and invalid UTF8 (73.832462ms)
+✔ Reject empty (0.442077ms)
+✔ Reject bad (0.133629ms)
+✔ Reject nan (0.139207ms)
+✔ Reject duplicateFieldAlias (0.061612ms)
+✔ Reject tooLong (0.057646ms)
+✔ Reject strings (0.070004ms)
+✔ Reject range (0.045438ms)
+✔ Reject fraction (0.037806ms)
+✔ Reject zero (0.084615ms)
+✔ Reject cap (0.072238ms)
+✔ Reject limit (0.04721ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 374.293884

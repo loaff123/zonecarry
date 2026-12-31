@@ -1,0 +1,1 @@
+{"cases": 697, "fixed": 7, "future_branches": 691307, "max_error": 5.306866057708248e-14, "observed_signals": 337, "rejected": 15, "seed": 173054, "seeded_paths": 540, "seeded_trees": 150, "tolerance": 2e-10}
