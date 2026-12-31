@@ -1,5 +1,7 @@
 # ZoneCarry
 
+[Open ZoneCarry](https://loaff123.github.io/zonecarry/) · [简体中文](#简体中文)
+
 Five flow readings above the centre line carry into the next shift. With all four Western Electric rules enabled, the model gives a **31.46%** chance of a signal over the next 25 readings from a stable process. Clearing the chart gives **21.95%**. The difference comes from the unfinished runs and windows at handover.
 
 Use ZoneCarry to compare proposed monitoring protocols before adoption. It computes first-signal probabilities locally in your browser or in Node, including overlapping tests, tied readings, simultaneous signals and an optional change in gauge resolution.
