@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>ZoneCarry · Control charts</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./app.mjs"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap nav">
+        <div class="brand">
+          <svg width="34" height="34" aria-hidden="true" viewBox="0 0 34 34">
+            <rect width="34" height="34" rx="9" fill="#64e2bc" />
+            <path d="M5 23h6l4-12 4 14 4-9h6" stroke="#112c48" stroke-width="3" fill="none" /></svg
+          >ZoneCarry
+        </div>
+        <span id="mode"></span><button id="lang"></button>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="top">
+        <div>
+          <p class="kicker" id="topic"></p>
+          <h1 id="heading"></h1>
+        </div>
+        <div class="tools">
+          <button id="edit"></button><button id="open"></button
+          ><input id="file" aria-labelledby="open" type="file" accept=".json" hidden /><button
+            id="save"
+          ></button>
+        </div>
+      </div>
+      <div class="grid">
+        <section class="config">
+          <h2 id="past"></h2>
+          <div id="spark"></div>
+          <form id="form">
+            <label for="points" id="pointsLabel"></label>
+            <textarea
+              rows="3"
+              id="points"
+              spellcheck="false"
+              maxlength="6000"
+              aria-describedby="source"
+            ></textarea>
+            <p class="help" id="source"></p>
+            <div class="tools">
+              <button type="button" id="example"></button><button type="button" id="empty"></button
+              ><button type="button" id="streak"></button>
+            </div>
+            <div id="params">
+              <label
+                ><span id="nLabel"></span
+                ><input id="horizon" type="number" min="1" max="100" required
+              /></label>
+              <label
+                ><span id="shiftLabel"></span
+                ><input id="shift" type="number" step="any" min=".1" max="3" required
+              /></label>
+              <label
+                ><span id="stepLabel"></span
+                ><input id="step" type="number" step=".01" min="0" max="1" required
+              /></label>
+              <label
+                ><span id="capLabel"></span
+                ><input id="cap" type="number" step="any" min="0" max="100" required
+              /></label>
+            </div>
+            <p class="help" id="stepHint"></p>
+            <button class="primary" id="apply"></button>
+          </form>
+          <p id="alert" role="alert"></p>
+        </section>
+        <section id="focusPanel">
+          <div class="row">
+            <h2 id="prob"></h2>
+            <span id="horizonTag"></span>
+          </div>
+          <p id="pending" role="status"></p>
+          <div id="switches"></div>
+          <div id="prior" role="status"></div>
+          <div id="result">
+            <div id="numbers"></div>
+            <div id="graph"></div>
+            <label id="scrub"
+              ><span id="reading"></span><input id="cursor" type="range" min="1" step="1"
+            /></label>
+            <div id="legend"></div>
+            <details id="breakdown">
+              <summary id="breakTitle"></summary>
+              <p class="help" id="overlap"></p>
+              <div id="causes"></div>
+            </details>
+          </div>
+        </section>
+      </div>
+      <section id="compare">
+        <div class="row">
+          <h2 id="compareTitle"></h2>
+          <button id="csv"></button>
+        </div>
+        <div class="decision">
+          <p id="summary" role="status"></p>
+          <button id="pick"></button>
+        </div>
+        <div class="decision" id="keep">
+          <p id="required"></p>
+          <button id="pickR1"></button>
+        </div>
+        <p id="hint" class="help"></p>
+        <div id="table"></div>
+      </section>
+      <section>
+        <h2 id="assumptions"></h2>
+        <p id="model"></p>
+        <ol id="rules"></ol>
+        <p id="caution"></p>
+        <a href="https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc322.htm">NIST §6.3.2.2</a>
+        · <a href="https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc32.htm">NIST §6.3.2</a>
+      </section>
+    </main>
+    <footer class="wrap"><span id="local"></span><a href="./LICENSE">MIT</a></footer>
+  </body>
+</html>
